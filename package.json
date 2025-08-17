@@ -1,0 +1,19 @@
+{
+  "name": "demo-api",
+  "version": "1.0.0",
+  "description": "A Node.js cryptocurrency data collector that fetches live data from CoinGecko API with filtering and export capabilities",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "example": "node index.js --limit 10 --min-market-cap 1000000000 --format both"
+  },
+  "keywords": ["cryptocurrency", "api", "data-collection", "coingecko", "csv", "json", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "csv-writer": "^1.6.0"
+  }
+}
